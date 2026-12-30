@@ -1,0 +1,61 @@
+{
+  "languages": ["de", "en"],
+  "sidebar": {
+    "de": [
+      {
+        "text": "Foodcoops in Österreich",
+        "link": "/de/austria/",
+        "items": [
+          { "text": "Foodsoft der IG FoodCoops", "link": "/de/austria/foodsoft" },
+          { "text": "Forum und andere Services", "link": "/de/austria/services" },
+          { "text": "Bankanbindung", "link": "/de/austria/bank-accounts" },
+          { "text": "Mehrwertsteuer", "link": "/de/austria/value-added-tax" },
+          { "text": "Pfand", "link": "/de/austria/deposits" }
+        ]
+      }
+    ],
+    "en": [
+      {
+        "text": "Foodcoops in Austria",
+        "link": "/en/austria/",
+        "items": [
+          { "text": "Foodsoft of IG FoodCoops", "link": "/en/austria/foodsoft" },
+          { "text": "Forum and other services", "link": "/en/austria/services" },
+          { "text": "Bank connection", "link": "/en/austria/bank-accounts" },
+          { "text": "VAT", "link": "/en/austria/value-added-tax" },
+          { "text": "Deposits", "link": "/en/austria/deposits" }
+        ]
+      }
+    ]
+  },
+  "hints": {
+    "/de/": { "text": "Informationen für Foodcoops in Österreich", "link": "/de/austria/" },
+    "/de/documentation/usage/navigation": { "text": "In Österreich: Adresse der Foodsoft", "link": "/de/austria/foodsoft" },
+    "/de/documentation/usage/communication": { "text": "In Österreich: Forum und andere Services", "link": "/de/austria/services" },
+    "/de/documentation/admin/general": { "text": "In Österreich: Foodsoft der IG FoodCoops", "link": "/de/austria/foodsoft" },
+    "/de/documentation/admin/request-foodsoftinstance": { "text": "In Österreich: Foodsoft bei der IG FoodCoops anfordern", "link": "/de/austria/foodsoft#eigene-foodsoft-anfordern" },
+    "/de/documentation/admin/foodsoft-demo": { "text": "In Österreich: Demo der IG FoodCoops", "link": "/de/austria/foodsoft#demo" },
+    "/de/documentation/admin/datenbank": { "text": "In Österreich: Zugang zur Datenbank", "link": "/de/austria/foodsoft#zugang-zur-datenbank" },
+    "/de/documentation/admin/setting-javascripts": { "text": "In Österreich: Beiträge im Forum", "link": "/de/austria/services#beiträge-zur-foodsoft" },
+    "/de/documentation/admin/finances/accounts": { "text": "In Österreich: Bankanbindung", "link": "/de/austria/bank-accounts" },
+    "/de/documentation/admin/finances/bank-accounts": { "text": "In Österreich: Unterstützte Banken und Einrichtung", "link": "/de/austria/bank-accounts" },
+    "/de/documentation/admin/finances/value-added-tax": { "text": "In Österreich: Mehrwertsteuersätze", "link": "/de/austria/value-added-tax" },
+    "/de/documentation/admin/finances/deposits": { "text": "In Österreich: Pfand und Mehrweg", "link": "/de/austria/deposits" },
+    "/de/documentation/development/first-steps": { "text": "In Österreich: Quellcode der Foodsoft der IG FoodCoops", "link": "/de/austria/foodsoft#quellcode" },
+    "/de/documentation/development/howtowrite": { "text": "In Österreich: An den österreichischen Seiten mitarbeiten", "link": "/de/austria/#mitarbeiten" },
+    "/en/": { "text": "Information for foodcoops in Austria", "link": "/en/austria/" },
+    "/en/documentation/usage/navigation": { "text": "In Austria: Address of Foodsoft", "link": "/en/austria/foodsoft" },
+    "/en/documentation/usage/communication": { "text": "In Austria: Forum and other services", "link": "/en/austria/services" },
+    "/en/documentation/admin/general": { "text": "In Austria: Foodsoft of IG FoodCoops", "link": "/en/austria/foodsoft" },
+    "/en/documentation/admin/request-foodsoftinstance": { "text": "In Austria: Requesting a Foodsoft from IG FoodCoops", "link": "/en/austria/foodsoft#requesting-your-own-foodsoft" },
+    "/en/documentation/admin/foodsoft-demo": { "text": "In Austria: Demo of IG FoodCoops", "link": "/en/austria/foodsoft#demo" },
+    "/en/documentation/admin/datenbank": { "text": "In Austria: Access to the database", "link": "/en/austria/foodsoft#access-to-the-database" },
+    "/en/documentation/admin/setting-javascripts": { "text": "In Austria: Posts in the forum", "link": "/en/austria/services#posts-about-foodsoft" },
+    "/en/documentation/admin/finances/accounts": { "text": "In Austria: Bank connection", "link": "/en/austria/bank-accounts" },
+    "/en/documentation/admin/finances/bank-accounts": { "text": "In Austria: Supported banks and setup", "link": "/en/austria/bank-accounts" },
+    "/en/documentation/admin/finances/value-added-tax": { "text": "In Austria: VAT rates", "link": "/en/austria/value-added-tax" },
+    "/en/documentation/admin/finances/deposits": { "text": "In Austria: Deposits and returnable containers", "link": "/en/austria/deposits" },
+    "/en/documentation/development/first-steps": { "text": "In Austria: Source code of the Foodsoft of IG FoodCoops", "link": "/en/austria/foodsoft#source-code" },
+    "/en/documentation/development/howtowrite": { "text": "In Austria: Contributing to the Austrian pages", "link": "/en/austria/#contributing" }
+  }
+}
